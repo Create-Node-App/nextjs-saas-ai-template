@@ -86,7 +86,7 @@
     "next-themes": "^0.4.6",
     "octokit": "^5.0.5",
     "openai": "^6.16.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "pdf-parse": "^2.4.5",
     "pino": "^10.2.1",
     "pino-pretty": "^13.1.3",
